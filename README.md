@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✦ Buildspace ✦
+# ✦ BuildSpace ✦
 
 <img src="./assests/banner.gif" alt="Buildspace animated banner" width="100%">
 
