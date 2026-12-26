@@ -2,7 +2,7 @@
 
 # ✦ Buildspace ✦
 
-<img src="./assets/banner.gif" alt="Buildspace animated banner" width="100%">
+<img src="./assests/banner.gif" alt="Buildspace animated banner" width="100%">
 
 <em>Keep learning, keep building, one small project at a time.</em>
 
