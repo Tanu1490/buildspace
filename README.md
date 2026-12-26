@@ -6,7 +6,6 @@
 
 <em>Keep learning, keep building, one small project at a time.</em>
 
-<br><br>
 
 <a href="#about">About</a> &nbsp;&nbsp;
 <a href="#tech-stack">Tech stack</a> &nbsp;&nbsp;
@@ -23,7 +22,7 @@
 
 Welcome to my little corner for building on the web.
 
-**Buildspace** is where I practise what I'm learning, try out new ideas and recreate designs that catch my eye. These are learning projects, so some are experiments and all of them are a step forward. The space will keep growing as I do.
+**BuildSpace** is where I practise what I'm learning, try out new ideas and recreate designs that catch my eye. These are learning projects, so some are experiments and all of them are a step forward. The space will keep growing as I do.
 
 <br>
 
@@ -94,8 +93,8 @@ For a new technology, add a heading and table below, for example:
 
 <br>
 
-**Small builds. Big dreams.** 💜
+**404: Limits not found.** 👾👀
 
-<sub>There's always room for one more project in Buildspace.</sub>
+<sub>There's always room for one more project in BuildSpace.</sub>
 
 </div>
