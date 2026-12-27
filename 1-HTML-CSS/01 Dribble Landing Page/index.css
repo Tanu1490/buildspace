@@ -1,0 +1,62 @@
+body {
+  background-color: #d5ff40;
+  margin: 0;
+}
+.site-header {
+  font-family: "Montserrat", sans-serif;
+  padding: 40px 60px;
+}
+
+.umlaut-d {
+  position: relative;
+  display: inline-block;
+}
+
+.umlaut-d::before {
+  content: "¨";
+  position: absolute;
+  top: -0.01em;
+  left: 10%;
+  font-size: 0.80em;
+  line-height: 1;
+}
+header a{
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+}
+
+.brand-name {
+  font-weight: bold;
+  font-weight: 600;
+  
+}
+
+.nav-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-links {
+  display: flex;
+  gap: 110px;
+}
+
+.hero-section-1{
+  padding:0 50px;
+  display: flex;
+  align-items: flex-end;
+  justify-content:space-between ;
+}
+.hero-text-1{
+  position: relative;
+  font-family: "DM Sans", sans-serif;
+  font-size: 220px;
+  font-weight:900;
+  letter-spacing: -0.03em;
+  margin: 0;
+  white-space: nowrap;
+}
+
+
