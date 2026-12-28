@@ -28,7 +28,7 @@ A simple QR code component that directs users to the Frontend Mentor website, bu
 ### Links
 
 - Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL:  [QR Code Component](https://qr-code-component-tanu1490.vercel.app/)
 
 ## My process
 
@@ -73,6 +73,7 @@ I used ChatGPT as a learning partner throughout this project.
 - Wrote the HTML and CSS myself and used ChatGPT to review my code for semantic structure, readability, and possible improvements.
 - Asked questions about HTML and CSS concepts and used the guidance to understand topics such as the box model, box-sizing, Flexbox, Grid, and parent-child layout relationships.
 - Used ChatGPT to improve how I explain my technical understanding and frame my thoughts in clearer words.
+- Learned how to deploy a static website using GitHub Pages and Vercel, with guidance from ChatGPT.
 
 
 ## Author
