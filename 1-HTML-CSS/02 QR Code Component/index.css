@@ -1,5 +1,6 @@
 body {
   background-color: hsl(212, 45%, 89%);
+  font-family: "Outfit", sans-serif;
   margin: 0;
 }
 
@@ -14,8 +15,9 @@ body {
   background-color: hsl(0, 0%, 100%);
   box-sizing: border-box;
   border-radius: 20px;
-  width: 320px;
-  padding: 16px 16px 40px 16px;
+  max-width: 320px;
+  width: 100%;
+  padding: 16px 16px 40px;
 
   display: flex;
   flex-direction: column;
@@ -23,13 +25,12 @@ body {
 }
 
 .qr-code-card img {
-  width: 288px;
-  height: 288px;
+  width: 100%;
+  height: auto;
   border-radius: 10px;
 }
 
 .qr-code-content {
-  font-family: "Outfit", sans-serif;
   padding: 0 16px;
   text-align: center;
 }
